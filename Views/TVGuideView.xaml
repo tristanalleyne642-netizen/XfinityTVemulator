@@ -1,0 +1,25 @@
+<UserControl x:Class="XfinityTVEmulator.Views.TVGuideView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="#1a1a1a"
+             Loaded="UserControl_Loaded">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0" Background="#0d0d0d" Orientation="Horizontal" VerticalAlignment="Center" Padding="20,0">
+            <TextBlock Text="Xfinity TV Guide" FontSize="24" Foreground="#00a8e1" FontWeight="Bold"/>
+            <Button x:Name="LogoutButton" Content="Logout" HorizontalAlignment="Right" Width="100" Height="40" Background="#ff6b6b" Foreground="#ffffff" Click="LogoutButton_Click"/>
+        </StackPanel>
+
+        <!-- TV Grid -->
+        <Grid Grid.Row="1" Padding="10">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel x:Name="ChannelPanel" Spacing="10"/>
+            </ScrollViewer>
+        </Grid>
+    </Grid>
+</UserControl>
